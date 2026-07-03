@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Tulsi Yadav 👋
 
-<!--
-**tulsi23yadav-max/tulsi23yadav-max** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 MBA in Business Analytics  
+📊 Aspiring Business Analyst  
+💻 Skills: SQL | Python | Excel | Power BI  
 
-Here are some ideas to get you started:
+## Projects
+- Sales Dashboard (Power BI)
+- SQL Business Data Analysis
+- Netflix Movie Data Analysis (Python)
+- Bike Sales Dashboard (Excel)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently Learning
+- Advanced SQL
+- Business Case Analysis
+- Dashboard Storytelling
+
+## Connect With Me
+🔗 LinkedIn: [View](www.linkedin.com/in/tulsi-yadav07)
