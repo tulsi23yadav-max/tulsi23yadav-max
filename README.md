@@ -16,4 +16,5 @@
 - Dashboard Storytelling
 
 ## Connect With Me
-🔗 LinkedIn: [View](www.linkedin.com/in/tulsi-yadav07)
+🔗 LinkedIn: www.linkedin.com/in/tulsi-yadav07
+📧 Email: tulsi23yadav@gmail.com
